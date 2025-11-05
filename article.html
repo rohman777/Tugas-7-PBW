@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Article - Jurnal Harian</title>
+    <link href="./dist/output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-gray-900 text-white min-h-screen">
+    <!-- Navbar -->
+    <nav class="bg-gray-800 py-4 shadow">
+      <div class="container mx-auto flex justify-between items-center px-4">
+        <div class="flex items-center space-x-4">
+          <!-- Title -->
+          <h1 class="text-2xl font-bold">📘 Jurnal</h1>
+        </div>
+
+        <!-- Navigation Menu -->
+        <ul class="flex space-x-6 text-lg font-medium">
+          <li><a href="index.html" class="hover:text-blue-400">Home</a></li>
+          <li><a href="article.html" class="text-blue-400">Article</a></li>
+          <li><a href="gallery.html" class="hover:text-blue-400">Gallery</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Form Jurnal -->
+    <main class="container mx-auto p-6">
+      <div class="bg-gray-800 p-6 rounded-lg shadow mb-8">
+        <h2 class="text-xl mb-4 font-semibold">Tulis Artikel Baru</h2>
+
+        <input type="text" id="title" placeholder="Judul Artikel" class="w-full mb-3 p-3 bg-gray-700 rounded outline-none" />
+
+        <textarea id="content" rows="4" placeholder="Ceritakan harimu..." class="w-full mb-4 p-3 bg-gray-700 rounded outline-none"></textarea>
+
+        <button onclick="saveJournal()" class="bg-blue-500 hover:bg-blue-600 px-6 py-2 rounded font-medium">Simpan</button>
+      </div>
+
+      <h2 class="text-xl font-semibold mb-4">Daftar Artikel</h2>
+      <div id="journalList" class="space-y-4"></div>
+    </main>
+
+    <!-- ✅ Script Jam Digital -->
+    <script>
+      function updateClock() {
+        const now = new Date();
+        const time = now.toLocaleTimeString("id-ID");
+        document.getElementById("clock").textContent = time;
+      }
+      setInterval(updateClock, 1000);
+      updateClock();
+    </script>
+  </body>
+</html>

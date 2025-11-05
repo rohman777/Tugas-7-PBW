@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Jurnal Harian</title>
+    <link href="./dist/output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-gray-900 text-white min-h-screen">
+    <!-- Navbar + Jam Digital di kiri Title -->
+    <nav class="bg-gray-800 py-4 shadow">
+      <div class="container mx-auto flex justify-between items-center px-4">
+        <div class="flex items-center space-x-4">
+          <!-- Jam Digital -->
+          <div class="flex flex-col items-start space-y-1">
+            <div class="text-lg font-mono bg-gray-700 px-3 py-1 rounded" id="clock-home"></div>
+            <div class="text-xs italic" id="date-home"></div>
+          </div>
+
+          <!-- Title -->
+          <h1 class="text-2xl font-bold">📘 Jurnal</h1>
+        </div>
+
+        <!-- Navigation Menu -->
+        <ul class="flex space-x-6 text-lg font-medium">
+          <li><a href="index.html" class="text-blue-400">Home</a></li>
+          <li><a href="article.html" class="hover:text-blue-400">Article</a></li>
+          <li><a href="gallery.html" class="hover:text-blue-400">Gallery</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ✅ Home Section -->
+    <section class="container mx-auto text-center p-10">
+      <h2 class="text-4xl font-bold mb-4">Selamat Datang 👋</h2>
+      <p class="max-w-2xl mx-auto text-gray-300">Ini adalah website jurnal digitalmu. Mulai menulis aktivitasmu setiap hari!</p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
